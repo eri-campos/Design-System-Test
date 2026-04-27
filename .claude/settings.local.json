@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__figma__get_design_context",
+      "mcp__figma__get_variable_defs",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:50203/iframe.html?id=components-toggle--on)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:50203/iframe.html?id=components-toggle--on\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"http://localhost:6007/iframe.html?id=components-toggle--on\")"
+    ]
+  }
+}
